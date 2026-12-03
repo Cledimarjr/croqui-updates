@@ -1,0 +1,17 @@
+{
+  "version": 102,
+  "versionName": "1.0.102",
+  "nativeHash": "ea63c1998f046085",
+  "date": "2026-12-03T12:39:31.845Z",
+  "notes": "🖼 Pranchas e perspectiva 3D sem a planta anexada por baixo",
+  "web": {
+    "file": "web-102.zip",
+    "sha256": "f1788279259d1baa08aae70366ab1fc33629826ee42f94600ef45409bbf54f78",
+    "size": 1626022
+  },
+  "apk": {
+    "file": "Croqui-1.0.102.apk",
+    "sha256": "be5be40708b917354f4d8ef109591381295adb87db8d19fdad24e27d505b3f90",
+    "size": 4440974
+  }
+}
