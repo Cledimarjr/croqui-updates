@@ -1,0 +1,17 @@
+{
+  "version": 108,
+  "versionName": "1.0.108",
+  "nativeHash": "ea63c1998f046085",
+  "date": "2026-12-21T17:39:43.558Z",
+  "notes": "📐 Planta baixa e implantação em PDF (pranchas A3 no estilo de arquitetura)",
+  "web": {
+    "file": "web-108.zip",
+    "sha256": "e43b22657a2fdb613bf21d234f78a4b225f0e352e58c9b1678312a126ad5f8ab",
+    "size": 1637985
+  },
+  "apk": {
+    "file": "Croqui-1.0.108.apk",
+    "sha256": "319190a58e0fb0b7c22d2e93cbeaab2e45acf6acbaa682e1fd1d1d4f2e9b79ea",
+    "size": 4453137
+  }
+}
