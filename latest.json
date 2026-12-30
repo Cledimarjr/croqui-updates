@@ -1,0 +1,17 @@
+{
+  "version": 118,
+  "versionName": "1.0.118",
+  "nativeHash": "ea63c1998f046085",
+  "date": "2026-12-30T21:26:18.815Z",
+  "notes": "📷 Câmera bullet presa na parede no 3D, fixação no quadro de infraestrutura e perspectiva nos prédios",
+  "web": {
+    "file": "web-118.zip",
+    "sha256": "cd144e67e89edeab82ccbebe11edad72ca95861db23c925d8f80162516cbdcae",
+    "size": 1658045
+  },
+  "apk": {
+    "file": "Croqui-1.0.118.apk",
+    "sha256": "e93094ded2436d944615ef6aea2e36a1a362a5677a955be43df422dfd72c13d0",
+    "size": 4473290
+  }
+}
